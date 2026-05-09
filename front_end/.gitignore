@@ -1,0 +1,8 @@
+node_modules/
+front_end/node_modules/
+front_end/.next/
+front_end/.env.local
+back_end/__pycache__/
+back_end/*.pyc
+back_end/food_embeddings.npy
+back_end/recipe_names.txts
